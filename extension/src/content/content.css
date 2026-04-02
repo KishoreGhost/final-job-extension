@@ -1,0 +1,6 @@
+/**
+ * Content script CSS — injected styles for the floating button and highlights.
+ */
+#jfp-float-btn:active {
+  transform: scale(0.97) !important;
+}
